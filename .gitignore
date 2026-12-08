@@ -21,3 +21,4 @@ reports/latest.json
 
 # Backup folders
 terraform_backup/
+reports/ci/
