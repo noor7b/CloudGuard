@@ -27,4 +27,15 @@ jobs:
         run: pip install checkov==3.3.30
 
       - name: Run Security Scan
-        run: checkov -d terraform --framework terraform
+        run: |
+          mkdir -p reports
+          checkov -d terraform --framework terraform -o cli -o json --output-file-path console,reports/ci-report.json
+
+      - name: Upload Security Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloudguard-security-report
+          path: reports/ci-report.json
+          if-no-files-found: error
+          retention-days: 30
