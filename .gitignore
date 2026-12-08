@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Sensitive files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary reports
+reports/temporary.json
+reports/latest_backup.json
+reports/latest.json
+
+# Backup folders
+terraform_backup/
