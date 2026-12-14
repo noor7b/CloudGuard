@@ -159,3 +159,9 @@ A Windows Application Control restriction temporarily blocked a Pandas component
 ## Conclusion
 
 CloudGuard demonstrates how automated security scanning, remediation analysis, interactive visualization, and CI/CD integration can improve cloud infrastructure configuration practices through DevSecOps.
+
+## Project Documentation
+
+- [Abstract and User Guide](docs/CloudGuard_Abstract.pdf)
+- [Academic Project Report](docs/CloudGuard_Academic_Report.pdf)
+- [Project Presentation](docs/CloudGuard_Presentation.pptx)
